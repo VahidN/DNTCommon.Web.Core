@@ -38,6 +38,8 @@ csharp_indent_switch_labels = true
 
 csharp_language_version = latest
 
+resharper_lambda_expression_can_be_made_static_highlighting=suggestion
+
 csharp_new_line_before_catch = true
 csharp_new_line_before_else = true
 csharp_new_line_before_finally = true
