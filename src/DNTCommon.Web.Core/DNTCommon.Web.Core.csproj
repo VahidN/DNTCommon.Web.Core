@@ -91,7 +91,7 @@
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-    <PackageReference Include="Roslynator.Analyzers" Version="5.1.0">
+    <PackageReference Include="Roslynator.Analyzers" Version="5.1.1">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
@@ -108,8 +108,8 @@
     <FrameworkReference Include="Microsoft.AspNetCore.App"/>
     <PackageReference Include="Microsoft.SourceLink.GitHub" Version="11.0.101" PrivateAssets="All"/>
     <PackageReference Include="System.IO.Hashing" Version="11.0.1"/>
-    <PackageReference Include="DNTPersianUtils.Core" Version="7.1.0"/>
-    <PackageReference Include="MailKit" Version="5.2.0"/>	
+    <PackageReference Include="DNTPersianUtils.Core" Version="7.1.2"/>
+    <PackageReference Include="MailKit" Version="5.2.1"/>	
     <PackageReference Include="HtmlAgilityPack" Version="1.13.2"/>
     <PackageReference Include="IPAddressRange" Version="6.3.0"/>
     <PackageReference Include="SkiaSharp" Version="4.159.0"/>
